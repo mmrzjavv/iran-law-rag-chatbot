@@ -1,0 +1,6 @@
+.venv/
+.env
+rag.sqlite
+__pycache__/
+*.pyc
+.DS_Store
